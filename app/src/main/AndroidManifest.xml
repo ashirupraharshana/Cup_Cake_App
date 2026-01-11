@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.New_app"
+        tools:targetApi="31">
+        <activity
+            android:name=".editcategory"
+            android:exported="false" />
+        <activity
+            android:name=".editcupcake"
+            android:exported="false" />
+        <activity
+            android:name=".ViewOrders"
+            android:exported="false" />
+        <activity
+            android:name=".MyOrders"
+            android:exported="false" />
+        <activity
+            android:name=".RemoveUserLoginDetails"
+            android:exported="false" />
+        <activity
+            android:name=".Remove_userInformation"
+            android:exported="false" />
+        <activity
+            android:name=".ManageUser"
+            android:exported="false" />
+        <activity
+            android:name=".deleteCupcake"
+            android:exported="false" />
+        <activity
+            android:name=".ManageCupcake"
+            android:exported="false" />
+        <activity
+            android:name=".DeleteCategory"
+            android:exported="false" />
+        <activity
+            android:name=".DeleteCupcake"
+            android:exported="false" />
+        <activity
+            android:name=".ViewCategories"
+            android:exported="false" />
+        <activity
+            android:name=".ViewCupcakes"
+            android:exported="false" />
+        <activity
+            android:name=".ViewUserDetails"
+            android:exported="false" />
+        <activity
+            android:name=".ViewUserInfo"
+            android:exported="false" />
+        <activity
+            android:name=".viewUserInfo"
+            android:exported="false" />
+        <activity
+            android:name=".manageCupcake"
+            android:exported="false" />
+        <activity
+            android:name=".manageCategory"
+            android:exported="false" />
+        <activity
+            android:name=".addcategory"
+            android:exported="false" />
+        <activity
+            android:name=".userform"
+            android:exported="false" />
+        <activity
+            android:name=".addcupcake"
+            android:exported="false" />
+        <activity
+            android:name=".addcustomers"
+            android:exported="false" />
+        <activity
+            android:name=".admin"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    android:textAlignment="center"
+    tools:context=".ManageUser">
+
+    <TextView
+        android:id="@+id/textView32"
+        android:layout_width="283dp"
+        android:layout_height="66dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="73dp"
+        android:layout_marginBottom="643dp"
+        android:fontFamily="sans-serif-smallcaps"
+        android:text="Manage User"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="34sp"
+        tools:layout_editor_absoluteX="141dp"
+        tools:layout_editor_absoluteY="80dp" />
+
+    <ImageView
+        android:id="@+id/imageView7"
+        android:layout_width="110dp"
+        android:layout_height="114dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="161dp"
+        android:layout_marginBottom="518dp"
+        app:srcCompat="@drawable/manageuser" />
+
+    <ImageButton
+        android:id="@+id/imageButton15"
+        android:layout_width="103dp"
+        android:layout_height="124dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="271dp"
+        android:layout_marginBottom="351dp"
+        android:backgroundTint="@color/cardview_shadow_end_color"
+        android:scaleType="fitXY"
+        app:srcCompat="@drawable/remove" />
+
+    <TextView
+        android:id="@+id/textView33"
+        android:layout_width="139dp"
+        android:layout_height="43dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="100dp"
+        android:layout_marginBottom="378dp"
+        android:fontFamily="sans-serif-smallcaps"
+        android:text="Remove User Information"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="16sp" />
+
+    <ImageButton
+        android:id="@+id/imageButton16"
+        android:layout_width="105dp"
+        android:layout_height="119dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="268dp"
+        android:layout_marginBottom="175dp"
+        android:backgroundTint="@color/cardview_shadow_end_color"
+        android:scaleType="fitXY"
+        app:srcCompat="@drawable/removeuserlogin" />
+
+    <TextView
+        android:id="@+id/textView35"
+        android:layout_width="203dp"
+        android:layout_height="43dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="48dp"
+        android:layout_marginBottom="208dp"
+        android:fontFamily="sans-serif-smallcaps"
+        android:text="Remive User Login information"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="16sp" />
+</RelativeLayout>
